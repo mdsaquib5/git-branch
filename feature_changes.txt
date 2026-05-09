@@ -1,0 +1,2 @@
+This is a new feature for the Awesome UI.
+Commit: Feature Complete.
